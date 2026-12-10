@@ -1,7 +1,39 @@
 {
-  "VersionCode": 228,
-  "VersionName": "0.3.228",
-  "Notes": "تحديث تهيئة التنبيهات والفحص التلقائي من رابط عام ثابت. التنزيل حسب الملفات المتغيرة فقط.",
-  "Android": [{"FromVersionCode":227,"ToVersionCode":228,"DownloadUrl":"https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/android-227-228.kdelta","PatchSha256":"F81BB294D49EEA2E0C1FAB4B5856A7A13137C11F5A7706B383967C593345F366"}],
-  "Windows": [{"FromVersionCode":227,"ToVersionCode":228,"DownloadUrl":"https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/windows-227-228.zip","PatchSha256":"77554615388BCC9163C7D4268CCA4681717EB9AF80D45331676356FD479815E5"}]
+  "VersionCode": 229,
+  "VersionName": "0.3.229",
+  "Notes": "إصلاح قراءة رقم الإصدار على ويندوز وتوحيد رقم الإصدار مع أندرويد. التحديثات تُنزّل الملفات المتغيرة فقط.",
+  "Android": [
+    {
+      "FromVersionCode": 227,
+      "ToVersionCode": 228,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/android-227-228.kdelta",
+      "PatchSha256": "F81BB294D49EEA2E0C1FAB4B5856A7A13137C11F5A7706B383967C593345F366"
+    },
+    {
+      "FromVersionCode": 228,
+      "ToVersionCode": 229,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v229/android-228-229.kdelta",
+      "PatchSha256": "B7A3376BAB4F84DDC4BAB5579C505FC24DA660739806A04F775CFBCA3A9ABFA5"
+    }
+  ],
+  "Windows": [
+    {
+      "FromVersionCode": 227,
+      "ToVersionCode": 228,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/windows-227-228.zip",
+      "PatchSha256": "77554615388BCC9163C7D4268CCA4681717EB9AF80D45331676356FD479815E5"
+    },
+    {
+      "FromVersionCode": 228,
+      "ToVersionCode": 229,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v229/windows-228-229.zip",
+      "PatchSha256": "6966932D60F5106CF668709AF4F4AAC52F1043C2FDEA749092CA05DD440B25A1"
+    },
+    {
+      "FromVersionCode": 1,
+      "ToVersionCode": 229,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v229/windows-228-229.zip",
+      "PatchSha256": "6966932D60F5106CF668709AF4F4AAC52F1043C2FDEA749092CA05DD440B25A1"
+    }
+  ]
 }
