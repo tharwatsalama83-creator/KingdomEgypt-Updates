@@ -1,21 +1,21 @@
 {
-  "VersionCode": 227,
-  "VersionName": "0.3.227",
-  "Notes": "إصدار تأسيس التحديثات التلقائية. يتم تنزيل فروق الملفات فقط والتحقق منها قبل التثبيت.",
+  "VersionCode": 228,
+  "VersionName": "0.3.228",
+  "Notes": "تحديث تهيئة التنبيهات والفحص التلقائي من رابط عام ثابت. التنزيل حسب الملفات المتغيرة فقط.",
   "Android": [
     {
-      "FromVersionCode": 226,
-      "ToVersionCode": 227,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v227/android-226-227.kdelta",
-      "PatchSha256": "FDA593DC431393B4A8E902E3A24B7CC6825159C24AAE7F3EF06ECC8069926574"
+      "FromVersionCode": 227,
+      "ToVersionCode": 228,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/android-227-228.kdelta",
+      "PatchSha256": "F81BB294D49EEA2E0C1FAB4B5856A7A13137C11F5A7706B383967C593345F366"
     }
   ],
   "Windows": [
     {
-      "FromVersionCode": 226,
-      "ToVersionCode": 227,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v227/windows-226-227.zip",
-      "PatchSha256": "448A18955A837778A0F17CEA00D49AC9E44BF905D5C6663E7886336C93F0B551"
+      "FromVersionCode": 227,
+      "ToVersionCode": 228,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/windows-227-228.zip",
+      "PatchSha256": "C3CA07A0E4D4D153537101FC40936770E5C4440A22285807368ED9BF97CE6993"
     }
   ]
 }
