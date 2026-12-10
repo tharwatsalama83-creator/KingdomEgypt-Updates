@@ -3,5 +3,5 @@
   "VersionName": "0.3.228",
   "Notes": "تحديث تهيئة التنبيهات والفحص التلقائي من رابط عام ثابت. التنزيل حسب الملفات المتغيرة فقط.",
   "Android": [{"FromVersionCode":227,"ToVersionCode":228,"DownloadUrl":"https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/android-227-228.kdelta","PatchSha256":"F81BB294D49EEA2E0C1FAB4B5856A7A13137C11F5A7706B383967C593345F366"}],
-  "Windows": [{"FromVersionCode":227,"ToVersionCode":228,"DownloadUrl":"https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/windows-227-228.zip","PatchSha256":"531A69E19B285B9C4230933AF3CE2034BBB46314B28358BFC0EA9F728D9CD58C"}]
+  "Windows": [{"FromVersionCode":227,"ToVersionCode":228,"DownloadUrl":"https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/windows-227-228.zip","PatchSha256":"77554615388BCC9163C7D4268CCA4681717EB9AF80D45331676356FD479815E5"}]
 }
