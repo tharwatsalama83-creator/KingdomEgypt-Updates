@@ -1,18 +1,45 @@
 {
-  "VersionCode": 231,
-  "VersionName": "0.3.231",
-  "Notes": "إغلاق صفحات الخامات والمشتريات عند الخروج من القسم مع الاحتفاظ بحالتها أثناء التنقل داخله، وإضافة إرسال التقارير بصيغة Excel بجانب الصورة وPDF. ملفات التحديث التفاضلية فقط.",
+  "VersionCode": 234,
+  "VersionName": "0.3.234",
+  "Notes": "إعادة تصميم هوية المجد لتنسجم مع الوضعين الفاتح والداكن، وفصل مفاتيح الدخول المحلية بين خادمي كينج والمجد. فروق تحديث مباشرة للإصدارات 231 و232 و233.",
   "Android": [
-    {"FromVersionCode": 227,"ToVersionCode": 228,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/android-227-228.kdelta","PatchSha256": "F81BB294D49EEA2E0C1FAB4B5856A7A13137C11F5A7706B383967C593345F366"},
-    {"FromVersionCode": 228,"ToVersionCode": 229,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v229/android-228-229.kdelta","PatchSha256": "B7A3376BAB4F84DDC4BAB5579C505FC24DA660739806A04F775CFBCA3A9ABFA5"},
-    {"FromVersionCode": 229,"ToVersionCode": 230,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v230/android-229-230.kdelta","PatchSha256": "022EC889B5388025BB9104FB5002A276D9F5ECAE2AFFA6D904E97A87BA282EE8"},
-    {"FromVersionCode": 230,"ToVersionCode": 231,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v231/android-230-231.kdelta","PatchSha256": "3AE8250A6ECC9FE0777DE6AC662DE236C3182461C7A37A0342DFF0DBE46B4BAF"}
+    {
+      "ToVersionCode": 234,
+      "FromVersionCode": 231,
+      "PatchSha256": "0A941F06A2796A3BD097F4BDB15C5D3ED7E64FB85A29B65DA4FE4ECA941D46B5",
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v234/android-231-234.kdelta"
+    },
+    {
+      "ToVersionCode": 234,
+      "FromVersionCode": 232,
+      "PatchSha256": "4DEF1F84E2605C29338431AE7DAD6B4D8C4A2BC40711E4F5242E1BA12A60BC2D",
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v234/android-232-234.kdelta"
+    },
+    {
+      "ToVersionCode": 234,
+      "FromVersionCode": 233,
+      "PatchSha256": "ECEE3FF9A71F1C19E10BF3E7F89A7F7D4482B67839A5C9BC48FA130CCB8B63E3",
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v234/android-233-234.kdelta"
+    }
   ],
   "Windows": [
-    {"FromVersionCode": 227,"ToVersionCode": 228,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v228/windows-227-228.zip","PatchSha256": "77554615388BCC9163C7D4268CCA4681717EB9AF80D45331676356FD479815E5"},
-    {"FromVersionCode": 228,"ToVersionCode": 229,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v229/windows-228-229.zip","PatchSha256": "6966932D60F5106CF668709AF4F4AAC52F1043C2FDEA749092CA05DD440B25A1"},
-    {"FromVersionCode": 1,"ToVersionCode": 229,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v229/windows-228-229.zip","PatchSha256": "6966932D60F5106CF668709AF4F4AAC52F1043C2FDEA749092CA05DD440B25A1"},
-    {"FromVersionCode": 229,"ToVersionCode": 230,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v230/windows-229-230.zip","PatchSha256": "40CC7C615EFB03FE82354712A43DDB6EB07DDBDAD30A49FBCEB2CDB9EE649186"},
-    {"FromVersionCode": 230,"ToVersionCode": 231,"DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v231/windows-230-231.zip","PatchSha256": "F5A4105F79ED3AE89B9F34B8C3ADF71CB057FC1AF2EF90FDD8895B149BC87565"}
+    {
+      "ToVersionCode": 234,
+      "FromVersionCode": 231,
+      "PatchSha256": "69D8B4BE6200D3F70AC2F7FCAA2195BCF9D843413E0A96FB984B58D3FE11CC6F",
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v234/windows-231-234.zip"
+    },
+    {
+      "ToVersionCode": 234,
+      "FromVersionCode": 232,
+      "PatchSha256": "A6FC4059E73C92471EFC3429EA50D831E3F1A71AD0494A16369EBF1C701A7F38",
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v234/windows-232-234.zip"
+    },
+    {
+      "ToVersionCode": 234,
+      "FromVersionCode": 233,
+      "PatchSha256": "DDF19B50DEF12BE1A6ED8145E5F47DE42F09D360E10BA1BD1759A42BC93FFD47",
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v234/windows-233-234.zip"
+    }
   ]
 }
