@@ -1,11 +1,11 @@
 {
-  "VersionCode": 239,
-  "VersionName": "0.3.239",
-  "Notes": "Android background sync, company-specific notification titles, and stability improvements.",
+  "VersionCode": 240,
+  "VersionName": "0.3.240",
+  "Notes": "تحديث مجاني لمكتبة Excel وتحسينات الاستيراد والتقارير في الخامات والمشتريات.",
   "Android": [
-    {"FromVersionCode": 234, "ToVersionCode": 239, "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v239/android-234-239.patch", "PatchSha256": "7B4E4C0F6787A5CEED009376D19BA59D9CB4C6FF717A38E3543CFED985FD46A4"}
+    {"FromVersionCode": 239, "ToVersionCode": 240, "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v240/android-239-240.delta", "PatchSha256": "065EE67886364DAD249A9AD064F64CC3B75DB9E8AFD3A00CA972CF014D5A8EB9"}
   ],
   "Windows": [
-    {"FromVersionCode": 234, "ToVersionCode": 239, "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v239/windows-234-239.zip", "PatchSha256": "32E9EB43476812D8623B167E3049CF080C319691DBAC740860751B408FBAE15A"}
+    {"FromVersionCode": 239, "ToVersionCode": 240, "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v240/windows-239-240.zip", "PatchSha256": "26A39E4D84E6E466092105F810A69A6F061BAA623814DBE4EC16F69FFFA1D3EC"}
   ]
 }
