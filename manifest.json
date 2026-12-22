@@ -1,7 +1,7 @@
 {
-  "VersionCode": 250,
-  "VersionName": "0.3.250",
-  "Notes": "تحسين تقرير الشركة وفلاتر الحركات، منع تكرار تحميل وشحن الحاوية، إصلاح الرجوع داخل الخامات والتصنيع، وتنظيف التحديد والفلاتر عند مغادرة الأقسام مع الحفاظ على البيانات.",
+  "VersionCode": 251,
+  "VersionName": "0.3.251",
+  "Notes": "إصلاح معاينة الكارتات وخطأ الصفوف وفلاش أشرطة التمرير، تنبيه منسق للحفظ قبل المعاينة، تحسين تفاصيل الكارتة وألوانها وأسعار الأصناف ودفعات الموردين مع الحفاظ على البيانات.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -26,6 +26,12 @@
       "ToVersionCode": 250,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/android-242-250.delta",
       "PatchSha256": "70C54C5C05AE616CC33F5678DDC0EC113B341966FC85A96EE48280A6520F0083"
+    },
+    {
+      "FromVersionCode": 250,
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/android-250-251.delta",
+      "PatchSha256": "ADF063C2636AEF59234094D856FF2C1085057E9454D2A9BDAA05AA772ED6F36F"
     }
   ],
   "Windows": [
@@ -49,51 +55,57 @@
     },
     {
       "FromVersionCode": 242,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     },
     {
       "FromVersionCode": 243,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     },
     {
       "FromVersionCode": 244,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     },
     {
       "FromVersionCode": 245,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     },
     {
       "FromVersionCode": 246,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     },
     {
       "FromVersionCode": 247,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     },
     {
       "FromVersionCode": 248,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     },
     {
       "FromVersionCode": 249,
-      "ToVersionCode": 250,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v250/windows-full-250.zip",
-      "PatchSha256": "1663829E240E2046BCE16D5228322A1FCF85DC9708BF3B11E1438B68C82BA597"
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
+    },
+    {
+      "FromVersionCode": 250,
+      "ToVersionCode": 251,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v251/windows-full-251.zip",
+      "PatchSha256": "6E8A480370E441EA8BB84A37BC52F6B7322503A5534BBAA69BDDDC142274BD1C"
     }
   ]
 }
