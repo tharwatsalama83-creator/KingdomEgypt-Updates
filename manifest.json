@@ -128,8 +128,8 @@
     {
       "FromVersionCode": 252,
       "ToVersionCode": 253,
-      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v253/windows-full-253.zip",
-      "PatchSha256": "E8EBF333F7F50AB5384379A784744EBB3254D552B4A8EB87C58E2367D5AC4E2C"
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v253/windows-252-253.zip",
+      "PatchSha256": "6F970848EB21F2ECB6B77DB6517A1E0D1D4715FDCA7ADF2D1F0412BC0CA41676"
     }
   ]
 }
