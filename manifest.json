@@ -1,7 +1,7 @@
 {
-  "VersionCode": 253,
-  "VersionName": "0.3.253",
-  "Notes": "حسابات السائقين وأجور عمال الإنتاج والخصومات، فواتير الأجور المجمعة والمنصرف اليومي، وتحسين الحسابات والواجهات والمزامنة. احفظ بياناتك ولا تحذف مجلد Data أو تطبيق الهاتف.",
+  "VersionCode": 254,
+  "VersionName": "0.3.254",
+  "Notes": "خزنة الشركة وروابط المصادر والرجوع الدقيق، وتحسين استجابة القائمة الجانبية للتبويبات المفتوحة، وتقسيم القوائم المالية الكبيرة إلى صفحات مع بقاء الإجماليات والتصدير كاملين، وإصلاح تحديد نطاق الأظرف وتداخل أيقونات الخزنة وألوان السائقين وأجور العمال. البيانات محفوظة عند التحديث فوق النسخة الحالية.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -44,6 +44,12 @@
       "ToVersionCode": 253,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v253/android-252-253.delta",
       "PatchSha256": "C31F5C040EAAE766FAA03BDB00EBAF79CA05C69343CDE15551DD55595FF71598"
+    },
+    {
+      "FromVersionCode": 253,
+      "ToVersionCode": 254,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v254/android-253-254.delta",
+      "PatchSha256": "98EBC157E5181EE16D17F64098C0F4A90671F9DAA8311C873BA0631CFA867926"
     }
   ],
   "Windows": [
@@ -130,6 +136,12 @@
       "ToVersionCode": 253,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v253/windows-252-253.zip",
       "PatchSha256": "6F970848EB21F2ECB6B77DB6517A1E0D1D4715FDCA7ADF2D1F0412BC0CA41676"
+    },
+    {
+      "FromVersionCode": 253,
+      "ToVersionCode": 254,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v254/windows-253-254.zip",
+      "PatchSha256": "EB869F51A18102A504876C5E3AD82BCCEAAF7E9CC9EAD8E6BD460F8974EB8372"
     }
   ]
 }
