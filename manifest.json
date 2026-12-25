@@ -1,7 +1,7 @@
 {
-  "VersionCode": 254,
-  "VersionName": "0.3.254",
-  "Notes": "خزنة الشركة وروابط المصادر والرجوع الدقيق، وتحسين استجابة القائمة الجانبية للتبويبات المفتوحة، وتقسيم القوائم المالية الكبيرة إلى صفحات مع بقاء الإجماليات والتصدير كاملين، وإصلاح تحديد نطاق الأظرف وتداخل أيقونات الخزنة وألوان السائقين وأجور العمال. البيانات محفوظة عند التحديث فوق النسخة الحالية.",
+  "VersionCode": 255,
+  "VersionName": "0.3.255",
+  "Notes": "تحسين ثبات التصنيع والسحب التلقائي والفلاتر، وتعريفات الأجور حسب المرحلة والصنف والنواتج الأساسية المتعددة، وأجرة سائق خاصة بالكارتة، وعرض مستحقات جميع العمال والمجموعات، وتحسين تنبيهات السلف والتباين. التحديث يحافظ على البيانات والإعدادات.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -50,6 +50,12 @@
       "ToVersionCode": 254,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v254/android-253-254.delta",
       "PatchSha256": "98EBC157E5181EE16D17F64098C0F4A90671F9DAA8311C873BA0631CFA867926"
+    },
+    {
+      "FromVersionCode": 254,
+      "ToVersionCode": 255,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v255/android-254-255.delta",
+      "PatchSha256": "5F64D5E3B5E4804A3F60BBA39A6A7B628B16FD9D72D3A5C7D66F2598BAA756C0"
     }
   ],
   "Windows": [
@@ -142,6 +148,12 @@
       "ToVersionCode": 254,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v254/windows-253-254.zip",
       "PatchSha256": "EB869F51A18102A504876C5E3AD82BCCEAAF7E9CC9EAD8E6BD460F8974EB8372"
+    },
+    {
+      "FromVersionCode": 254,
+      "ToVersionCode": 255,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v255/windows-254-255.zip",
+      "PatchSha256": "CB068AE3B1FD107C22B5E9D8138A71011871861FBEED5C940463118214A6B7B0"
     }
   ]
 }
