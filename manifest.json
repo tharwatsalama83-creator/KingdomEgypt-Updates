@@ -1,7 +1,7 @@
 {
-  "VersionCode": 255,
-  "VersionName": "0.3.255",
-  "Notes": "تحسين ثبات التصنيع والسحب التلقائي والفلاتر، وتعريفات الأجور حسب المرحلة والصنف والنواتج الأساسية المتعددة، وأجرة سائق خاصة بالكارتة، وعرض مستحقات جميع العمال والمجموعات، وتحسين تنبيهات السلف والتباين. التحديث يحافظ على البيانات والإعدادات.",
+  "VersionCode": 256,
+  "VersionName": "0.3.256",
+  "Notes": "تحسين ثبات العرض والفلاتر والتنقل والتحديد، وفترة عرض السجلات والموسم وإعدادات المظهر، مع مقدمة اختيارية معطلة افتراضيًا. يحافظ التحديث على البيانات والإعدادات.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -56,6 +56,12 @@
       "ToVersionCode": 255,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v255/android-254-255.delta",
       "PatchSha256": "5F64D5E3B5E4804A3F60BBA39A6A7B628B16FD9D72D3A5C7D66F2598BAA756C0"
+    },
+    {
+      "FromVersionCode": 255,
+      "ToVersionCode": 256,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v256/android-255-256.delta",
+      "PatchSha256": "78F7D8B7C952B05C11AEA8013C6CB48D14DF67C09C1DD414E4780D489BAA87FD"
     }
   ],
   "Windows": [
@@ -154,6 +160,12 @@
       "ToVersionCode": 255,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v255/windows-254-255.zip",
       "PatchSha256": "CB068AE3B1FD107C22B5E9D8138A71011871861FBEED5C940463118214A6B7B0"
+    },
+    {
+      "FromVersionCode": 255,
+      "ToVersionCode": 256,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v256/windows-255-256.zip",
+      "PatchSha256": "68E7024EB91DF092426220F03373676D110B971714FFC68A47A7655816379EA4"
     }
   ]
 }
