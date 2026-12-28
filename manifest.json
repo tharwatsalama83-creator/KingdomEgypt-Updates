@@ -1,7 +1,7 @@
 {
-  "VersionCode": 257,
-  "VersionName": "0.3.257",
-  "Notes": "إصلاح فتح الحضور من أول مرة، والمزامنة والصلاحيات والعمليات المعلقة وسلة المحذوفات، وتحسين مساحة أدوات وفلاتر أندرويد مع الحفاظ على شكل البرنامج والبيانات والإعدادات.",
+  "VersionCode": 258,
+  "VersionName": "0.3.258",
+  "Notes": "حلول المزامنة والمعلق، حفظ سريع وهوية ثابتة، تجديد الدخول والنسخ، فلاتر الموردين، مصدر المصنع والعكس الجزئي وأجوره، جدول العهدات وهوية ألوان الدخول، تسريع التنقل في ويندوز مع إغلاق صفحات القسم عند مغادرته وثبات كروت المشتريات، وإصلاحات الحضور وأيقونات وأدوات أندرويد.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -68,6 +68,12 @@
       "ToVersionCode": 257,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v257/android-256-257.delta",
       "PatchSha256": "A45A950E20E791E8BDCEFE1C4B20A032AA35DC5C39E9D404E5707205D08B8DAF"
+    },
+    {
+      "FromVersionCode": 257,
+      "ToVersionCode": 258,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v258/android-257-258.delta",
+      "PatchSha256": "649E5B09B252C30983C8F3B0B52947963D72F343A7D9CA4789E5935A1900CCB7"
     }
   ],
   "Windows": [
@@ -178,6 +184,12 @@
       "ToVersionCode": 257,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v257/windows-256-257.zip",
       "PatchSha256": "C26E2251A9D86227C9281561D86558FB79AB99AB2C19BA2A2B657C2C0DCF5A8E"
+    },
+    {
+      "FromVersionCode": 257,
+      "ToVersionCode": 258,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v258/windows-257-258.zip",
+      "PatchSha256": "6EACB6726C436B0F8BFBFD27698D660C644C2D4993C7EA5C60F44C4AB6918AFA"
     }
   ]
 }
