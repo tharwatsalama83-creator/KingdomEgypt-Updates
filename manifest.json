@@ -1,7 +1,7 @@
 {
-  "VersionCode": 259,
-  "VersionName": "0.3.259",
-  "Notes": "تحديث صرف الأجور بالإضافي والسلفة والخصم من الشاشة نفسها، وتقليل الخطوات مع المعاينة والتأكيد، وتحسين سجل العمليات وعرض الصافي، وإعداد مستقل لكل جهاز لكثافة الجداول مع الحفاظ افتراضيًا على العرض الحالي، وتحسين الدخول والكيبورد والحافز وعكس ناتج التصنيع.",
+  "VersionCode": 260,
+  "VersionName": "0.3.260",
+  "Notes": "تنظيم أجور الإنتاج في تبويب موحد للإضافات والمستقطعات، وتأمين ثابت مع تجاوز أسبوع، وسلفة من المشتريات دون تكرار الحسابات، وإعداد موحد للربط، وكشف أسبوع مفصل، وتصحيح التواريخ مع سجل التعديلات، وتحسين تنبيهات السلف والتصنيع والتقارير والتنقل.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -80,6 +80,12 @@
       "ToVersionCode": 259,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v259/android-258-259.delta",
       "PatchSha256": "420BD02A6EB8124958BC43122124B741FA3C6D8F3800A8FB848262239702F732"
+    },
+    {
+      "FromVersionCode": 259,
+      "ToVersionCode": 260,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v260/android-259-260.delta",
+      "PatchSha256": "40B4A04AC897D23EE83F89CB747CBCC722FB48CB9B840463712DA89C90B7E782"
     }
   ],
   "Windows": [
@@ -202,6 +208,12 @@
       "ToVersionCode": 259,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v259/windows-258-259.zip",
       "PatchSha256": "F077B48CE9A1DE568C3AA7E2E874CC8815821D178D20A597ACB88E888255DD9C"
+    },
+    {
+      "FromVersionCode": 259,
+      "ToVersionCode": 260,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v260/windows-259-260.zip",
+      "PatchSha256": "21020296487FBD50889A5D3D0D6AE4BD444E204E3FF5767620B11927BD381366"
     }
   ]
 }
