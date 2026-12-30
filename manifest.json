@@ -1,7 +1,7 @@
 {
-  "VersionCode": 261,
-  "VersionName": "0.3.261",
-  "Notes": "إصلاح معاينة وتعديل الكارتة ورسائل البيانات الناقصة، وسجل موحد للتعديلات والمحذوفات مع قبل وبعد، وتعديل الحاويات والتحويلات مع مراجعة المخزون ومنع تكرار الأثر، وتجميع تفاصيل الأجور والإنتاج وتحسين الأعمدة والبحث.",
+  "VersionCode": 262,
+  "VersionName": "0.3.262",
+  "Notes": "تبسيط تفاصيل أجور الأسبوع إلى حركة واحدة لكل صف، وإخفاء الأكواد والتكرار والمبالغ غير المتعلقة بالحركة، مع حفظ تفاصيل الإنتاج والتعريفة والحافز والتسويات. عرض جميع أقسام سجل التعديلات حتى الأقسام الفارغة.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -92,6 +92,12 @@
       "ToVersionCode": 261,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v261/android-260-261.delta",
       "PatchSha256": "4C2B5E8059A7C0D7D39C7364DCCEE98AD42FADC88A1E81734F03B212B6A8E5C1"
+    },
+    {
+      "FromVersionCode": 261,
+      "ToVersionCode": 262,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v262/android-261-262.delta",
+      "PatchSha256": "D2754C226AA07BBC7B6CFA05CF3863C74BCD230315A201BDEC689D6A91D1049E"
     }
   ],
   "Windows": [
@@ -226,6 +232,12 @@
       "ToVersionCode": 261,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v261/windows-260-261.zip",
       "PatchSha256": "8CD2B9FBA78065ABB17B675E72546A31A10E0875AC6A9880A24F2AD1A3DB81E1"
+    },
+    {
+      "FromVersionCode": 261,
+      "ToVersionCode": 262,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v262/windows-261-262.zip",
+      "PatchSha256": "A494377425E8037239ABA8A311C13056E75C7AA179FEB40AD1EBD17AC724363A"
     }
   ]
 }
