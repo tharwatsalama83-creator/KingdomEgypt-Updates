@@ -1,7 +1,7 @@
 {
-  "VersionCode": 264,
-  "VersionName": "0.3.264",
-  "Notes": "إصلاح الدخول السحابي على أندرويد وتهيئة الحساب الجديد، وتحسين المزامنة ومجموعات الموردين وحفظ التقارير، وتصحيح عرض التعديلات المعلقة والتقارير المالية بالتاريخ، مع الحفاظ على البيانات والصلاحيات.",
+  "VersionCode": 265,
+  "VersionName": "0.3.265",
+  "Notes": "تحسين ثبات وسرعة الواجهات، وإصلاح إغلاق الجداول واختيار المورد، وأصناف تصنيع مستقلة عن مجموعات الشراء، وربط السائق بعدة سيارات، وتبسيط التأمين والمستقطعات، ورسائل نجاح وفشل وانتظار بألوان واضحة. يحافظ التحديث على البيانات والإعدادات.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -110,6 +110,12 @@
       "ToVersionCode": 264,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v264/android-263-264.delta",
       "PatchSha256": "874D02DC7802E554DC145A3A51A15A1C1435FF997258497C0184ACD91640BA42"
+    },
+    {
+      "FromVersionCode": 264,
+      "ToVersionCode": 265,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v265/android-264-265.delta",
+      "PatchSha256": "CFDADD86F088DBCAFB1249873F88FB1DACD1B670B77AEE87E3AE1EE482E11A87"
     }
   ],
   "Windows": [
@@ -262,6 +268,12 @@
       "ToVersionCode": 264,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v264/windows-263-264.zip",
       "PatchSha256": "C211E939C1349148D0C5BC16A687D6CEFA3EE3538F10EA9FD4508D1A03071D1E"
+    },
+    {
+      "FromVersionCode": 264,
+      "ToVersionCode": 265,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v265/windows-264-265.zip",
+      "PatchSha256": "214C0ECFFA86E09DB064DC7785391D13DB2A848909D72FEB67BA04CC06363610"
     }
   ]
 }
