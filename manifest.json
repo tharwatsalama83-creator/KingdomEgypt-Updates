@@ -1,7 +1,7 @@
 {
-  "VersionCode": 267,
-  "VersionName": "0.3.267",
-  "Notes": "إصلاح قفل ملفات التحديث واستكمال التنزيل المنقطع وإعادة استخدام الملفات المكتملة، ومنع كاش قديم لفحص الإصدار، واستكمال تثبيت أندرويد دون تنزيل جديد. مسارات مباشرة من264 و265 و266 مع حفظ البيانات. إذا تعثر المحدّث القديم استخدم أداة ويندوز أوAPK الرسمي المرفق مرة واحدة؛ إصلاح الاستكمال الدائم يعمل بعد تثبيت267.",
+  "VersionCode": 268,
+  "VersionName": "0.3.268",
+  "Notes": "إصلاح عرض الجداول تلقائيًا على الشاشات الصغيرة، وتحسين تقارير الخامات والموردين والأجور والسائقين وملفات Excel وصور الهاتف، وإظهار سعر الطن أو الكيلو والسائق ومكان الاستلام في الكارتات، وإصلاح تنقل الجداول واستعادة المزامنة بعد رجوع أندرويد من الخلفية. التحديث من267 إلى268 يحافظ على بياناتك وإعداداتك.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -128,6 +128,12 @@
       "ToVersionCode": 267,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v267/android-266-267.delta",
       "PatchSha256": "048E5C600CC1299717FD945737026A455C5B18A00E04E40298E579991238C311"
+    },
+    {
+      "FromVersionCode": 267,
+      "ToVersionCode": 268,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v268/android-267-268.delta",
+      "PatchSha256": "7C0A6BD75FA2DB69EF1839957CA08F92A7B2B0EDD61726870374E5CF7F3FAE19"
     }
   ],
   "Windows": [
@@ -298,6 +304,12 @@
       "ToVersionCode": 267,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v267/windows-266-267.zip",
       "PatchSha256": "9750BF58D391CB8B84D8781C269351C6F61FDF15B81FC485CB8479A8A8FD6806"
+    },
+    {
+      "FromVersionCode": 267,
+      "ToVersionCode": 268,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v268/windows-267-268.zip",
+      "PatchSha256": "13A09F17DBC5FE58288405EC694E51C99131BCE6B8930BC915BC46F049080D2B"
     }
   ],
   "HistoricalWindows": [
