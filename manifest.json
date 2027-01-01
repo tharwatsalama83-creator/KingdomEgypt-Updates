@@ -1,7 +1,7 @@
 {
-  "VersionCode": 265,
-  "VersionName": "0.3.265",
-  "Notes": "تحسين ثبات وسرعة الواجهات، وإصلاح إغلاق الجداول واختيار المورد، وأصناف تصنيع مستقلة عن مجموعات الشراء، وربط السائق بعدة سيارات، وتبسيط التأمين والمستقطعات، ورسائل نجاح وفشل وانتظار بألوان واضحة. يحافظ التحديث على البيانات والإعدادات.",
+  "VersionCode": 266,
+  "VersionName": "0.3.266",
+  "Notes": "تحسين العرض التلقائي للجداول على الشاشات الصغيرة، وفلاتر المسعر وغير المسعر، وتوضيح دفعات واستحقاقات الموردين والمتبقي الحالي، وصور هاتف ملونة سهلة القراءة بإجماليات وتقسيم منظم، مع تصدير PDF وExcel كامل البيانات. يحافظ التحديث على البيانات والإعدادات.",
   "Android": [
     {
       "FromVersionCode": 239,
@@ -116,6 +116,12 @@
       "ToVersionCode": 265,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v265/android-264-265.delta",
       "PatchSha256": "CFDADD86F088DBCAFB1249873F88FB1DACD1B670B77AEE87E3AE1EE482E11A87"
+    },
+    {
+      "FromVersionCode": 265,
+      "ToVersionCode": 266,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v266/android-265-266.delta",
+      "PatchSha256": "FA1A36A59866C00DC76601BBFADD9CC586B7A3358B9D985E0AF7EDEBF3264DB2"
     }
   ],
   "Windows": [
@@ -274,6 +280,12 @@
       "ToVersionCode": 265,
       "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v265/windows-264-265.zip",
       "PatchSha256": "214C0ECFFA86E09DB064DC7785391D13DB2A848909D72FEB67BA04CC06363610"
+    },
+    {
+      "FromVersionCode": 265,
+      "ToVersionCode": 266,
+      "DownloadUrl": "https://github.com/tharwatsalama83-creator/KingdomEgypt-Updates/releases/download/v266/windows-265-266.zip",
+      "PatchSha256": "31878248568446F92A527A9AB25E672374CE50FD2678B8ECEDAD76C32CA34623"
     }
   ]
 }
